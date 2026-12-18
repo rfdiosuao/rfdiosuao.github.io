@@ -605,8 +605,8 @@ function sync(){
  doc.lang=current==='zh'?'zh-CN':current;doc.dir=['ar','fa'].includes(current)?'rtl':'ltr';doc.dataset.locale=current;
 }
 function localURL(name,hash=''){
- const base='https://yiwu-demo-gallery.balancedcrystal64.chatgpt.site/';
- return base+(name==='index'?'':name)+'?lang='+current+hash;
+ const base='https://rfdiosuao.github.io/yiwu-sites/';
+ return base+(name==='index'?'':'industry-'+name+'.html')+'?lang='+current+hash;
 }
 function apply(c){
  if(!valid(c)||c===current)return;
