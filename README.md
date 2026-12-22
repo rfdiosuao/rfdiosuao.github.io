@@ -1,3 +1,5 @@
+<p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a></p>
+
 # 宇航的个人网站 🚀
 
 一个现代化的、响应式的个人门户网站，集成了内容管理系统和云端数据库同步。
